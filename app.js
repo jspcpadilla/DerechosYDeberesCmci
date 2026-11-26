@@ -56,7 +56,7 @@ const chapters = [
           ["LUNA", "Si algo no me gusta, ¿puedo contarlo en Atención al Usuario?", "luna"],
           ["RECEPCIÓN", "Sí. Tu atención sigue. También te explicamos cómo pedir copia de tu historia clínica con ayuda de un adulto.", "recepcion"]
         ],
-        note: "Sofía agrega: «Participar en un estudio es voluntario. Puedes decir que no y seguir recibiendo atención»."
+        note: "«Participar en un estudio es voluntario. Puedes decir que no y seguir recibiendo atención»."
       }
     ]
   },
